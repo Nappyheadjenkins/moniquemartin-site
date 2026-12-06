@@ -11,7 +11,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("mdInline", (s) => (s ? md.renderInline(String(s)) : ""));
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
   eleventyConfig.addFilter("pad", (n) => String(n).padStart(2, "0"));
-  eleventyConfig.addFilter("vimeoId", (s) => (String(s || "").match(/(\d{6,})/) || [])[1] || "");
+  eleventyConfig.addFilter("vimeoId", (s) => (/vimeo\.com/.test(s || "") && (String(s).match(/(\d{6,})/) || [])[1]) || "");
+  eleventyConfig.addFilter("youtubeId", (s) =>
+    (String(s || "").match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/) || [])[1] || "");
 
   // Work entries, ordered by the "Order" number set in the editor (lowest first).
   eleventyConfig.addCollection("work", (api) =>

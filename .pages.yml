@@ -17,7 +17,7 @@ content:
       - { name: intro, label: Intro statement, type: text }
       - { name: workTitle, label: Work section title, type: string }
       - { name: videoTitle, label: Video title, type: string }
-      - { name: videoUrl, label: Vimeo link (blank hides the video), type: string }
+      - { name: videoUrl, label: Vimeo or YouTube link (blank hides the video), type: string }
       - { name: quote, label: Quote (blank hides it), type: text }
       - { name: quoteAuthor, label: Quote author, type: string }
       - { name: quoteRole, label: Quote author's title, type: string }
@@ -52,7 +52,7 @@ content:
       - { name: coverAlt, label: Cover photo description, type: string }
       - { name: coverCredit, label: Photo credit, type: string }
       - { name: logo, label: Project logo (optional), type: image }
-      - { name: video, label: Vimeo link, type: string }
+      - { name: video, label: Vimeo or YouTube link, type: string }
       - { name: quote, label: Quote, type: text }
       - { name: quoteAuthor, label: Quote author, type: string }
       - name: gallery
