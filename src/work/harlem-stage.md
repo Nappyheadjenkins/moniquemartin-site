@@ -1,12 +1,12 @@
 ---
-title: Harlem Stage
 category: Commissioning & programming
-role: Director of Programming
-year: 2017–2021
-order: 3
-summary: Introducing Harlem Stage’s first international artist and expanding its commissioning and education programs.
 cover: /media/monique-with-artists.jpg
 coverAlt: Monique Martin with a group of artists on stage
+role: Director of Programming
+summary: Introducing Harlem Stage’s first international artist and expanding its commissioning and education programs.
+title: Harlem Stage
+year: 2017–2021
+order: 3
 ---
 As Director of Programming for Harlem Stage, Monique introduced the venue’s first international artist, Afro-Swedish MC and playwright Jason “Timbuktu” Diakité, and expanded its commissioning and education programs.
 

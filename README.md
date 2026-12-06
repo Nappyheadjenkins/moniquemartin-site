@@ -11,3 +11,4 @@ Monique Martin's portfolio site, hosted free on Cloudflare Pages.
 - Photos live in `src/media`. Font: Inter Tight (self-hosted in `src/static/fonts`).
 - Old WordPress addresses (`/mintyfresh/`, `/bio/`, `?page_id=`) forward to the new pages.
 - The old WordPress copy is in git history and on the `old-site-snapshot` branch.
+- Visual editor: a claude.ai page (https://claude.ai/artifact/U9DAVWm58erfSczhBEGaZK) shows the site with clickable text and photos and saves a draft. To publish it, Claude reads the editor's `site/draft` document and runs `python3 scripts/apply-editor-draft.py draft.json [uploaded-photos-dir]`, then commits to main.

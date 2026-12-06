@@ -1,15 +1,15 @@
 ---
-title: SummerStage
 category: Festival programming
-role: Programming Director, City Parks Foundation
-year: 2007–2017
-order: 2
-summary: A decade programming New York’s biggest free outdoor festival, bringing contemporary circus to SummerStage for the first time.
 cover: /media/monique-summerstage-stage.jpg
 coverAlt: Monique Martin on the SummerStage stage
 gallery:
-  - image: /media/summerstage-kids.jpg
-    alt: Monique Martin with an artist at SummerStage Kids
+- alt: Monique Martin with an artist at SummerStage Kids
+  image: /media/summerstage-kids.jpg
+role: Programming Director, City Parks Foundation
+summary: A decade programming New York’s biggest free outdoor festival, bringing contemporary circus to SummerStage for the first time.
+title: SummerStage
+year: 2007–2017
+order: 2
 ---
 As Programming Director for City Parks Foundation’s SummerStage Festival, Monique expanded the programming by including contemporary circus, presenting local, national and international artists.
 

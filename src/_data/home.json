@@ -1,28 +1,58 @@
 {
+  "contactHeadline": "Let’s make something worth showing up for.",
   "headline": "Propagator of art, culture & ideas.",
-  "roles": "Independent curator · Creative producer · Artist · Marketing consultant",
   "heroImage": "/media/minty-fresh/mfc-096a3023.jpg",
   "heroImageAlt": "Minty Fresh Circus performers stacked in a human tower",
-  "introLabel": "About",
   "intro": "Monique Martin brings her passion and experience in community building through the arts to elevate and instigate. She has partnered with, produced for and performed at Joe’s Pub, Disney Theatricals, the Apollo Theater, New Victory Theater, Southbank Centre, The Shed, NJPAC and HBO.",
-  "workTitle": "Selected work",
-  "videoTitle": "Take a peek inside our Wonderworld",
-  "videoUrl": "https://vimeo.com/90778683",
+  "introLabel": "About",
+  "partners": [
+    {
+      "logo": "/media/logos/CityParksFoundation_Logo.png",
+      "name": "City Parks Foundation"
+    },
+    {
+      "logo": "/media/logos/HS_Logo_black-tagline-large.png",
+      "name": "Harlem Stage"
+    },
+    {
+      "logo": "/media/logos/HBO-logo.png",
+      "name": "HBO"
+    },
+    {
+      "logo": "/media/logos/ps-njpac-01-new.png",
+      "name": "NJPAC"
+    },
+    {
+      "logo": "/media/logos/med_NewVictory.png",
+      "name": "The New Victory Theater"
+    },
+    {
+      "logo": "/media/logos/public_b_w.png",
+      "name": "The Public Theater"
+    },
+    {
+      "logo": "/media/logos/queenstheater.png",
+      "name": "Queens Theatre"
+    },
+    {
+      "logo": "/media/logos/southbankcenre.png",
+      "name": "Southbank Centre"
+    },
+    {
+      "logo": "/media/logos/dtp_logo.png",
+      "name": "Disney Theatrical Productions"
+    },
+    {
+      "logo": "/media/logos/new_hiarts_logotwenty_archive_Blue_Full.png",
+      "name": "Hi-ARTS"
+    }
+  ],
+  "partnersTitle": "Partners & presenters",
   "quote": "Monique is as majestic as earth’s highest mountain. If her handprint is on a project, just know it is a “must see” event.",
   "quoteAuthor": "Kamilah Forbes",
   "quoteRole": "Executive Producer, Apollo Theater",
-  "partnersTitle": "Partners & presenters",
-  "partners": [
-    { "name": "City Parks Foundation", "logo": "/media/logos/CityParksFoundation_Logo.png" },
-    { "name": "Harlem Stage", "logo": "/media/logos/HS_Logo_black-tagline-large.png" },
-    { "name": "HBO", "logo": "/media/logos/HBO-logo.png" },
-    { "name": "NJPAC", "logo": "/media/logos/ps-njpac-01-new.png" },
-    { "name": "The New Victory Theater", "logo": "/media/logos/med_NewVictory.png" },
-    { "name": "The Public Theater", "logo": "/media/logos/public_b_w.png" },
-    { "name": "Queens Theatre", "logo": "/media/logos/queenstheater.png" },
-    { "name": "Southbank Centre", "logo": "/media/logos/southbankcenre.png" },
-    { "name": "Disney Theatrical Productions", "logo": "/media/logos/dtp_logo.png" },
-    { "name": "Hi-ARTS", "logo": "/media/logos/new_hiarts_logotwenty_archive_Blue_Full.png" }
-  ],
-  "contactHeadline": "Let’s make something worth showing up for."
+  "roles": "Independent curator · Creative producer · Artist · Marketing consultant",
+  "videoTitle": "Take a peek inside our Wonderworld",
+  "videoUrl": "https://vimeo.com/90778683",
+  "workTitle": "Selected work"
 }
