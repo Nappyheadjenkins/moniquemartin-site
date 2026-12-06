@@ -3,6 +3,7 @@ layout: base.njk
 ---
 <article class="project">
   <header class="hero hero-short">
+    {% if logo %}<img class="project-logo reveal" src="{{ logo }}" alt="{{ title }} logo">{% endif %}
     <p class="label reveal">{{ category }}</p>
     <h1 class="display reveal">{{ title }}</h1>
     <dl class="meta reveal">
