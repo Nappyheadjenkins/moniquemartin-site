@@ -1,0 +1,56 @@
+---
+layout: base.njk
+bodyClass: home
+permalink: /
+---
+<section class="hero">
+  <h1 class="display reveal">{{ home.headline }}</h1>
+  <p class="roles reveal">{{ home.roles }}</p>
+</section>
+{% if home.heroImage %}
+<figure class="hero-img reveal"><img src="{{ home.heroImage }}" alt="{{ home.heroImageAlt }}" fetchpriority="high"></figure>
+{% endif %}
+
+<section class="split reveal">
+  <p class="label">{{ home.introLabel }}</p>
+  <div>
+    <div class="statement">{{ home.intro | md | safe }}</div>
+    <a class="arrow" href="/about/">More about Monique</a>
+  </div>
+</section>
+
+<section class="work-grid">
+  <div class="section-head reveal"><p class="label">{{ home.workTitle }}</p><a class="arrow" href="/work/">All work</a></div>
+  {% for item in collections.work %}
+  <a class="card reveal{% if not item.data.cover %} card-type{% endif %}" href="{{ item.url }}">
+    {% if item.data.cover %}<div class="card-img"><img src="{{ item.data.cover }}" alt="{{ item.data.coverAlt }}" loading="lazy"></div>
+    {% else %}<div class="card-img card-blank"><span>{{ item.data.title }}</span></div>{% endif %}
+    <div class="card-meta"><h2>{{ item.data.title }}</h2><p>{{ item.data.category }}{% if item.data.year %} · {{ item.data.year }}{% endif %}</p></div>
+  </a>
+  {% endfor %}
+</section>
+
+{% if home.videoUrl %}
+<section class="video-block reveal">
+  <p class="label">{{ home.videoTitle }}</p>
+  {% set url = home.videoUrl %}{% set videoTitle = home.videoTitle %}{% include "video.njk" %}
+</section>
+{% endif %}
+
+{% if home.quote %}
+<section class="bigquote reveal">
+  <blockquote><p>“{{ home.quote }}”</p></blockquote>
+  <p class="cite"><strong>{{ home.quoteAuthor }}</strong> {{ home.quoteRole }}</p>
+</section>
+{% endif %}
+
+{% if home.partners.length %}
+<section class="partners reveal">
+  <p class="label">{{ home.partnersTitle }}</p>
+  <ul>{% for p in home.partners %}<li><img src="{{ p.logo }}" alt="{{ p.name }}" loading="lazy"></li>{% endfor %}</ul>
+</section>
+{% endif %}
+<script>
+  // Forward links from the old WordPress site (?page_id=...).
+  (function(){var m={"1386":"/work/minty-fresh-circus/","7126":"/about/"};var id=new URLSearchParams(location.search).get("page_id");if(id&&m[id])location.replace(m[id]);})();
+</script>

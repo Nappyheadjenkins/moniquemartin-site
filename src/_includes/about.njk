@@ -1,0 +1,26 @@
+---
+layout: base.njk
+---
+<section class="hero hero-short">
+  <h1 class="display reveal">{{ headline }}</h1>
+  <p class="roles reveal">{{ home.roles }}</p>
+</section>
+<section class="about-top">
+  {% if portrait %}<figure class="reveal"><img src="{{ portrait }}" alt="{{ portraitAlt }}"></figure>{% endif %}
+  <div class="prose reveal">{% if lead %}<p class="lead">{{ lead }}</p>{% endif %}{{ content | safe }}</div>
+</section>
+{% if expertise.length %}
+<section class="expertise">
+  <p class="label reveal">Expertise</p>
+  {% for e in expertise %}
+  <details class="reveal"{% if loop.first %} open{% endif %}><summary><span class="num">{{ loop.index | pad }}</span>{{ e.title }}</summary><div class="prose">{{ e.text | md | safe }}</div></details>
+  {% endfor %}
+</section>
+{% endif %}
+{% if gallery.length %}<section class="gallery">{% for g in gallery %}<figure class="reveal"><img src="{{ g.image }}" alt="{{ g.alt }}" loading="lazy"></figure>{% endfor %}</section>{% endif %}
+{% if boards.length %}
+<section class="partners reveal">
+  <p class="label">{{ boardsTitle }}</p>
+  <ul>{% for b in boards %}<li>{% if b.logo %}<img src="{{ b.logo }}" alt="{{ b.name }}" loading="lazy">{% else %}<span>{{ b.name }}</span>{% endif %}</li>{% endfor %}</ul>
+</section>
+{% endif %}

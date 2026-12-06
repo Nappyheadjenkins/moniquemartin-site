@@ -1,0 +1,20 @@
+---
+layout: base.njk
+permalink: /work/
+title: Work
+eleventyExcludeFromCollections: true
+---
+<section class="hero hero-short">
+  <h1 class="display reveal">Work</h1>
+</section>
+<ol class="work-list">
+  {% for item in collections.work %}
+  <li class="reveal"><a href="{{ item.url }}">
+    <span class="num">{{ loop.index | pad }}</span>
+    <span class="t">{{ item.data.title }}</span>
+    <span class="r">{{ item.data.role }}</span>
+    <span class="y">{{ item.data.year }}</span>
+    {% if item.data.cover %}<img class="peek" src="{{ item.data.cover }}" alt="" loading="lazy">{% endif %}
+  </a></li>
+  {% endfor %}
+</ol>

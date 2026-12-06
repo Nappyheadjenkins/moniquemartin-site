@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set pageTitle = (title + " — " + site.title) if title else (site.title + " — " + site.tagline) %}
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ summary or site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:description" content="{{ summary or site.description }}">
+<meta property="og:image" content="{{ site.url }}{{ cover or home.heroImage }}">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.png">
+<link rel="preload" href="/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<style>:root{--accent:{{ site.accent or "#e6007e" }}}</style>
+</head>
+<body class="{{ bodyClass }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="mark" href="/">{{ site.title }}<span class="dot">.</span></a>
+  <nav aria-label="Main">
+    <a href="/work/"{% if page.url.startsWith("/work/") %} aria-current="page"{% endif %}>Work</a>
+    <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="foot" id="contact">
+  <p class="foot-label">Get in touch</p>
+  <p class="foot-big">{% if site.email %}<a href="mailto:{{ site.email }}">{{ home.contactHeadline }}</a>{% else %}{{ home.contactHeadline }}{% endif %}</p>
+  {% if site.email %}<p class="foot-email"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% endif %}
+  <div class="foot-row">
+    <ul class="social">
+      {% if site.instagram %}<li><a href="{{ site.instagram }}" rel="me">Instagram</a></li>{% endif %}
+      {% if site.facebook %}<li><a href="{{ site.facebook }}" rel="me">Facebook</a></li>{% endif %}
+      {% if site.linkedin %}<li><a href="{{ site.linkedin }}" rel="me">LinkedIn</a></li>{% endif %}
+      {% if site.vimeo %}<li><a href="{{ site.vimeo }}" rel="me">Vimeo</a></li>{% endif %}
+    </ul>
+    <p>© {{ "now" | year }} {{ site.title }}</p>
+  </div>
+</footer>
+<script>
+  // Fade content in as it scrolls into view.
+  (function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
+  els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>

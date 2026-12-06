@@ -1,0 +1,35 @@
+---
+layout: base.njk
+---
+<article class="project">
+  <header class="hero hero-short">
+    <p class="label reveal">{{ category }}</p>
+    <h1 class="display reveal">{{ title }}</h1>
+    <dl class="meta reveal">
+      {% if role %}<div><dt>Role</dt><dd>{{ role }}</dd></div>{% endif %}
+      {% if year %}<div><dt>Year</dt><dd>{{ year }}</dd></div>{% endif %}
+    </dl>
+  </header>
+  {% if cover %}<figure class="hero-img reveal"><img src="{{ cover }}" alt="{{ coverAlt }}">{% if coverCredit %}<figcaption>{{ coverCredit }}</figcaption>{% endif %}</figure>{% endif %}
+  <section class="split reveal">
+    <p class="label">Overview</p>
+    <div class="prose">{% if summary %}<p class="lead">{{ summary }}</p>{% endif %}{{ content | safe }}</div>
+  </section>
+  {% if quote %}
+  <section class="bigquote reveal"><blockquote><p>“{{ quote }}”</p></blockquote>{% if quoteAuthor %}<p class="cite"><strong>{{ quoteAuthor }}</strong></p>{% endif %}</section>
+  {% endif %}
+  {% if video %}<section class="video-block reveal">{% set url = video %}{% set videoTitle = title %}{% include "video.njk" %}</section>{% endif %}
+  {% if gallery.length %}
+  <section class="gallery">{% for g in gallery %}<figure class="reveal"><img src="{{ g.image }}" alt="{{ g.alt }}" loading="lazy"></figure>{% endfor %}</section>
+  {% endif %}
+  {% if team.length %}
+  <section class="team">
+    <p class="label reveal">{{ teamTitle or "Creative team" }}</p>
+    <ul>{% for m in team %}<li class="reveal">{% if m.photo %}<img src="{{ m.photo }}" alt="" loading="lazy">{% endif %}<h3>{{ m.name }}</h3><p>{{ m.role }}</p></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  {% set next = collections.work | getNextCollectionItem(page) or collections.work[0] %}
+  {% if next and next.url != page.url %}
+  <a class="next reveal" href="{{ next.url }}"><span class="label">Next project</span><span class="display">{{ next.data.title }}</span></a>
+  {% endif %}
+</article>

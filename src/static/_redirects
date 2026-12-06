@@ -1,4 +1,8 @@
-/index.html        /            301
-/wp-admin/*        /            302
-/wp-login.php      /            302
-/xmlrpc.php        /            302
+/index.html        /                              301
+/mintyfresh        /work/minty-fresh-circus/      301
+/mintyfresh/       /work/minty-fresh-circus/      301
+/bio               /about/                        301
+/bio/              /about/                        301
+/wp-admin/*        /                              302
+/wp-login.php      /                              302
+/xmlrpc.php        /                              302

@@ -1,24 +1,124 @@
 # Pages CMS editor settings (https://pagescms.org). Sign in at app.pagescms.org with GitHub.
-# The pages are the old site's HTML, copied as-is so the design matches exactly.
 media:
-  input: src/wp-content/uploads
-  output: /wp-content/uploads
+  input: src/media
+  output: /media
 content:
   - name: home
-    label: Home page (HTML)
+    label: Home page
     type: file
-    path: src/index.html
+    path: src/_data/home.json
+    format: json
     fields:
-      - { name: body, label: Page HTML, type: code, options: { language: html } }
-  - name: mintyfresh
-    label: Mintyfresh page (HTML)
+      - { name: headline, label: Big headline, type: string }
+      - { name: roles, label: Line under the headline, type: string }
+      - { name: heroImage, label: Large photo, type: image }
+      - { name: heroImageAlt, label: Photo description (for screen readers), type: string }
+      - { name: introLabel, label: Intro label, type: string }
+      - { name: intro, label: Intro statement, type: text }
+      - { name: workTitle, label: Work section title, type: string }
+      - { name: videoTitle, label: Video title, type: string }
+      - { name: videoUrl, label: Vimeo link (blank hides the video), type: string }
+      - { name: quote, label: Quote (blank hides it), type: text }
+      - { name: quoteAuthor, label: Quote author, type: string }
+      - { name: quoteRole, label: Quote author's title, type: string }
+      - { name: partnersTitle, label: Logos section title, type: string }
+      - name: partners
+        label: Partner logos
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: logo, label: Logo, type: image }
+      - { name: contactHeadline, label: Big line at the bottom of every page, type: string }
+  - name: work
+    label: Work (projects)
+    type: collection
+    path: src/work
+    filename: "{fields.title}.md"
+    exclude: [index.njk, work.json]
+    view:
+      fields: [title, year, order]
+      sort: [order]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: category, label: Category (small label), type: string }
+      - { name: role, label: Monique's role, type: string }
+      - { name: year, label: Year or status, type: string }
+      - { name: order, label: Order (1 shows first), type: number }
+      - { name: hidden, label: Hide from the site, type: boolean }
+      - { name: summary, label: One-line summary, type: text }
+      - { name: cover, label: Cover photo (blank shows a colored title card), type: image }
+      - { name: coverAlt, label: Cover photo description, type: string }
+      - { name: coverCredit, label: Photo credit, type: string }
+      - { name: video, label: Vimeo link, type: string }
+      - { name: quote, label: Quote, type: text }
+      - { name: quoteAuthor, label: Quote author, type: string }
+      - name: gallery
+        label: Photo gallery
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Photo, type: image }
+          - { name: alt, label: Description, type: string }
+      - { name: teamTitle, label: Team section title, type: string }
+      - name: team
+        label: Team members
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: role, label: Role, type: string }
+          - { name: photo, label: Photo, type: image }
+      - { name: body, label: Story, type: rich-text }
+  - name: about
+    label: About page
     type: file
-    path: src/mintyfresh/index.html
+    path: src/about.md
     fields:
-      - { name: body, label: Page HTML, type: code, options: { language: html } }
-  - name: bio
-    label: Bio page (HTML)
+      - { name: layout, type: string, hidden: true }
+      - { name: permalink, type: string, hidden: true }
+      - { name: title, type: string, hidden: true }
+      - { name: headline, label: Big headline, type: string }
+      - { name: portrait, label: Portrait photo, type: image }
+      - { name: portraitAlt, label: Portrait description, type: string }
+      - { name: lead, label: Opening sentence, type: text }
+      - name: expertise
+        label: Expertise areas
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Area, type: string }
+          - { name: text, label: Details (one "- " line per point), type: text }
+      - name: gallery
+        label: Extra photos
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Photo, type: image }
+          - { name: alt, label: Description, type: string }
+      - { name: boardsTitle, label: Boards title, type: string }
+      - name: boards
+        label: Board memberships
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: logo, label: Logo, type: image }
+      - { name: body, label: Bio, type: rich-text }
+  - name: site
+    label: Site settings
     type: file
-    path: src/bio/index.html
+    path: src/_data/site.json
+    format: json
     fields:
-      - { name: body, label: Page HTML, type: code, options: { language: html } }
+      - { name: title, label: Name, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: description, label: Description for Google, type: text }
+      - { name: url, label: Site address, type: string }
+      - { name: accent, label: Accent color, type: string, description: "A hex color like #e6007e" }
+      - { name: email, label: Contact email (blank hides it), type: string }
+      - { name: instagram, label: Instagram link, type: string }
+      - { name: facebook, label: Facebook link, type: string }
+      - { name: linkedin, label: LinkedIn link, type: string }
+      - { name: vimeo, label: Vimeo link, type: string }
