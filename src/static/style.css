@@ -28,7 +28,7 @@ a{color:inherit}
 .prose ul{padding-left:1.1em}.prose li{margin:.5em 0}.prose li::marker{color:var(--accent)}
 
 /* Sections */
-section,.hero-img,.next{padding:0 var(--pad)}
+section,.hero-img,.next,.project>header{padding-left:var(--pad);padding-right:var(--pad)}
 .hero{padding-top:clamp(60px,14vh,180px);padding-bottom:clamp(40px,8vh,96px)}
 .hero-short{padding-top:clamp(48px,10vh,140px);padding-bottom:clamp(32px,5vh,64px)}
 .roles{margin:clamp(20px,3vw,40px) 0 0;font-size:clamp(1rem,1.4vw,1.3rem);color:var(--muted);max-width:44ch}
