@@ -19,5 +19,3 @@ highlights:
 Monique produced multiple sold-out programs for the Apollo Theater in Harlem, one of the world’s most storied stages.
 
 Among them was Represent!, a celebration of young talent in the Apollo Family Series. Hosted by the Mayhem Poets, it featured New York City youth ensembles including Batoto Yetu Dance Company, Harbor Latin Youth Ensemble, Harlem Heavenly Notes, Impact Repertory Theatre Troupe and the Josunjari classical string trio, with special guest Keke Palmer, star of Akeelah and the Bee.
-
-Monique also pitched and associate produced a top-rated segment for HBO that achieved multiple airings.
