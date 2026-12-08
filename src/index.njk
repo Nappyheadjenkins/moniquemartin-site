@@ -23,7 +23,7 @@ permalink: /
   <div class="section-head reveal"><p class="label">{{ home.workTitle }}</p><a class="arrow" href="/work/">All work</a></div>
   {% for item in collections.work %}{% if loop.index <= (home.workCount or 6) %}
   <a class="card reveal{% if not item.data.cover %} card-type{% endif %}" href="{{ item.url }}">
-    {% if item.data.cover %}<div class="card-img"><img src="{{ item.data.cover }}" alt="{{ item.data.coverAlt }}" loading="lazy"></div>
+    {% if item.data.cover %}<div class="card-img"><img src="{{ item.data.cover }}" alt="{{ item.data.coverAlt }}" loading="lazy"{% if item.data.coverPosition %} style="object-position:{{ item.data.coverPosition }}"{% endif %}></div>
     {% else %}<div class="card-img card-blank"><span>{{ item.data.title }}</span></div>{% endif %}
     <div class="card-meta"><h2>{{ item.data.title }}</h2><p>{{ item.data.category }}{% if item.data.year %} · {{ item.data.year }}{% endif %}</p></div>
   </a>

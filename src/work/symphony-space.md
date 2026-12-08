@@ -4,7 +4,9 @@ category: Independent creative producing
 role: Curator
 year: 2023–2025
 summary: Curating Symphony Space’s all-day Wall to Wall marathons, eight-hour tributes to Stevie Wonder, Prince and the women of soul.
-cover: ''
+cover: /media/wall-to-wall-stevie-wonder.jpg
+coverAlt: 'Symphony Space Wall to Wall Stevie Wonder banner: free, Saturday November 8, 2 to 10pm'
+coverPosition: left center
 video: https://www.youtube.com/watch?v=XgpwuVs5i2c
 highlights:
 - title: Wall to Wall Stevie Wonder

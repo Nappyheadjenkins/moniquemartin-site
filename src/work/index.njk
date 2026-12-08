@@ -14,7 +14,7 @@ eleventyExcludeFromCollections: true
     <span class="t">{{ item.data.title }}</span>
     <span class="r">{{ item.data.role }}</span>
     <span class="y">{{ item.data.year }}</span>
-    {% if item.data.cover %}<img class="peek" src="{{ item.data.cover }}" alt="" loading="lazy">{% endif %}
+    {% if item.data.cover %}<img class="peek" src="{{ item.data.cover }}" alt="" loading="lazy"{% if item.data.coverPosition %} style="object-position:{{ item.data.coverPosition }}"{% endif %}>{% endif %}
   </a></li>
   {% endfor %}
 </ol>

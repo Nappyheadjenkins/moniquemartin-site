@@ -52,6 +52,7 @@ content:
       - { name: cover, label: Cover photo (blank shows a colored title card), type: image }
       - { name: coverAlt, label: Cover photo description, type: string }
       - { name: coverCredit, label: Photo credit, type: string }
+      - { name: coverPosition, label: Which part of the cover to keep when cropped (e.g. left center), type: string }
       - { name: logo, label: Project logo (optional), type: image }
       - { name: video, label: Vimeo or YouTube link, type: string }
       - { name: quote, label: Quote, type: text }
