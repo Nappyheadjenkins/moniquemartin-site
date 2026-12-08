@@ -34,6 +34,7 @@ section,.hero-img,.next,.project>header{padding-left:var(--pad);padding-right:va
 .roles{margin:clamp(20px,3vw,40px) 0 0;font-size:clamp(1rem,1.4vw,1.3rem);color:var(--muted);max-width:44ch}
 .hero-img{margin:0}
 .hero-img img{width:100%;max-height:88vh;object-fit:cover}
+.hero-small img{width:auto;max-width:min(100%,900px);max-height:none}
 .hero-img figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
 .split{display:grid;grid-template-columns:1fr;gap:var(--gap);padding-top:clamp(64px,12vh,160px);padding-bottom:clamp(64px,12vh,160px)}
 .statement p{font-size:clamp(1.6rem,3.6vw,3.4rem);line-height:1.1;letter-spacing:-.035em;font-weight:450;margin:0;text-wrap:pretty}

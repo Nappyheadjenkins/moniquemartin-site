@@ -7,6 +7,7 @@ summary: Curating Symphony Space’s all-day Wall to Wall marathons, eight-hour 
 cover: /media/wall-to-wall-stevie-wonder.jpg
 coverAlt: 'Symphony Space Wall to Wall Stevie Wonder banner: free, Saturday November 8, 2 to 10pm'
 coverPosition: left center
+coverSmall: true
 video: https://www.youtube.com/watch?v=XgpwuVs5i2c
 highlights:
 - title: Wall to Wall Stevie Wonder

@@ -11,7 +11,7 @@ layout: base.njk
       {% if year %}<div><dt>Year</dt><dd>{{ year }}</dd></div>{% endif %}
     </dl>
   </header>
-  {% if cover %}<figure class="hero-img reveal"><img src="{{ cover }}" alt="{{ coverAlt }}">{% if coverCredit %}<figcaption>{{ coverCredit }}</figcaption>{% endif %}</figure>{% endif %}
+  {% if cover %}<figure class="hero-img reveal{% if coverSmall %} hero-small{% endif %}"><img src="{{ cover }}" alt="{{ coverAlt }}">{% if coverCredit %}<figcaption>{{ coverCredit }}</figcaption>{% endif %}</figure>{% endif %}
   <section class="split reveal">
     <p class="label">Overview</p>
     <div class="prose">{% if summary %}<p class="lead">{{ summary }}</p>{% endif %}{{ content | safe }}</div>
