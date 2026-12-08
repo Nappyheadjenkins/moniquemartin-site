@@ -19,6 +19,12 @@ layout: base.njk
   {% if quote %}
   <section class="bigquote reveal"><blockquote><p>“{{ quote }}”</p></blockquote>{% if quoteAuthor %}<p class="cite"><strong>{{ quoteAuthor }}</strong></p>{% endif %}</section>
   {% endif %}
+  {% if highlights.length %}
+  <section class="highlights">
+    <p class="label reveal">{{ highlightsTitle or "Highlights" }}</p>
+    <ul>{% for h in highlights %}<li class="reveal">{% if h.url %}<a href="{{ h.url }}" rel="noopener">{% endif %}<span class="h-t">{{ h.title }}</span>{% if h.note %}<span class="h-n">{{ h.note }}</span>{% endif %}{% if h.url %}<span class="h-go" aria-hidden="true">↗</span></a>{% endif %}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
   {% if video %}<section class="video-block reveal">{% set url = video %}{% set videoTitle = title %}{% include "video.njk" %}</section>{% endif %}
   {% if gallery.length %}
   <section class="gallery">{% for g in gallery %}<figure class="reveal"><img src="{{ g.image }}" alt="{{ g.alt }}" loading="lazy"></figure>{% endfor %}</section>

@@ -9,7 +9,24 @@ role: Programming Director, City Parks Foundation
 summary: A decade programming New York’s biggest free outdoor festival, bringing contemporary circus to SummerStage for the first time.
 title: SummerStage
 year: 2007–2017
-order: 2
+order: 5
+video: https://www.youtube.com/watch?v=5co-MzfwSK4
+highlights:
+- title: Rhiannon Giddens
+  url: https://www.youtube.com/watch?v=5co-MzfwSK4
+- title: Charlie Parker Jazz Festival
+  note: Various artists
+  url: https://www.youtube.com/watch?v=LtvFIej6c6k
+- title: Tank and the Bangas
+  url: https://www.youtube.com/watch?v=PSWjhC2vwS4
+- title: Ledisi
+  url: https://www.youtube.com/watch?v=Q3fRbl0NfOc
+- title: Kalabante Cirque
+  url: https://www.youtube.com/shorts/6GqcOMnC3Ek
+- title: The Met Opera
+  url: https://www.youtube.com/watch?v=xUeAWf9L3QY
+- title: Samara Joy
+  url: https://www.youtube.com/watch?v=ygRTFkPFFTw
 ---
 As Programming Director for City Parks Foundation’s SummerStage Festival, Monique expanded the programming by including contemporary circus, presenting local, national and international artists.
 

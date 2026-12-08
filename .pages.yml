@@ -16,6 +16,7 @@ content:
       - { name: introLabel, label: Intro label, type: string }
       - { name: intro, label: Intro statement, type: text }
       - { name: workTitle, label: Work section title, type: string }
+      - { name: workCount, label: How many projects show on the home page, type: number }
       - { name: videoTitle, label: Video title, type: string }
       - { name: videoUrl, label: Vimeo or YouTube link (blank hides the video), type: string }
       - { name: quote, label: Quote (blank hides it), type: text }
@@ -62,6 +63,15 @@ content:
         fields:
           - { name: image, label: Photo, type: image }
           - { name: alt, label: Description, type: string }
+      - { name: highlightsTitle, label: Highlights title, type: string }
+      - name: highlights
+        label: Highlights (shows, artists, press)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: note, label: Short note, type: string }
+          - { name: url, label: Link (optional), type: string }
       - { name: teamTitle, label: Team section title, type: string }
       - name: team
         label: Team members
