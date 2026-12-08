@@ -17,6 +17,8 @@ export default function (eleventyConfig) {
     const names = { "youtube.com": "YouTube", "youtu.be": "YouTube", "vimeo.com": "Vimeo", "nytimes.com": "The New York Times", "instagram.com": "Instagram" };
     return names[h] || h;
   });
+  const buildId = Date.now().toString(36);
+  eleventyConfig.addGlobalData("buildId", buildId);
   eleventyConfig.addFilter("pad", (n) => String(n).padStart(2, "0"));
   eleventyConfig.addFilter("vimeoId", (s) => (/vimeo\.com/.test(s || "") && (String(s).match(/(\d{6,})/) || [])[1]) || "");
   eleventyConfig.addFilter("youtubeId", (s) =>
