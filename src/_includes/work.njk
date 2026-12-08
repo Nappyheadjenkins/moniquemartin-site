@@ -22,7 +22,7 @@ layout: base.njk
   {% if highlights.length %}
   <section class="highlights">
     <p class="label reveal">{{ highlightsTitle or "Highlights" }}</p>
-    <ul>{% for h in highlights %}<li class="reveal">{% if h.url %}<a href="{{ h.url }}" rel="noopener">{% endif %}<span class="h-t">{{ h.title }}</span>{% if h.note %}<span class="h-n">{{ h.note }}</span>{% endif %}{% if h.url %}<span class="h-go" aria-hidden="true">↗</span></a>{% endif %}</li>{% endfor %}</ul>
+    <ul>{% for h in highlights %}<li class="reveal">{% if h.url %}<a href="{{ h.url }}" target="_blank" rel="noopener">{% endif %}<span class="h-t">{{ h.title }}</span>{% if h.note %}<span class="h-n">{{ h.note }}</span>{% endif %}{% if h.url %}<span class="h-go"><span class="h-off">Opens {{ h.url | linkHost }} in a new tab</span><span aria-hidden="true">↗</span></span></a>{% endif %}</li>{% endfor %}</ul>
   </section>
   {% endif %}
   {% if video %}<section class="video-block reveal">{% set url = video %}{% set videoTitle = title %}{% include "video.njk" %}</section>{% endif %}

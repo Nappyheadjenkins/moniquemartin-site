@@ -10,6 +10,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("md", (s) => (s ? md.render(String(s)) : ""));
   eleventyConfig.addFilter("mdInline", (s) => (s ? md.renderInline(String(s)) : ""));
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
+  // Friendly site name for an outside link, e.g. "YouTube" or "symphonyspace.org".
+  eleventyConfig.addFilter("linkHost", (u) => {
+    let h = "";
+    try { h = new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; }
+    const names = { "youtube.com": "YouTube", "youtu.be": "YouTube", "vimeo.com": "Vimeo", "nytimes.com": "The New York Times", "instagram.com": "Instagram" };
+    return names[h] || h;
+  });
   eleventyConfig.addFilter("pad", (n) => String(n).padStart(2, "0"));
   eleventyConfig.addFilter("vimeoId", (s) => (/vimeo\.com/.test(s || "") && (String(s).match(/(\d{6,})/) || [])[1]) || "");
   eleventyConfig.addFilter("youtubeId", (s) =>
