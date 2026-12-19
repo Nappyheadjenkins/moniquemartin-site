@@ -75,7 +75,7 @@ team:
 teamTitle: Confirmed creative team
 title: Minty Fresh Circus
 video: https://vimeo.com/1107544774
-year: In development
+year: On tour
 order: 1
 ---
 Minty Fresh Circus is a journey through time and space, using circus and dance as the forms with which to explore themes of liberation when it exists only through the imagination. In past and future realities, bodies transmit codes of protection, adornment, healing, joy, and spiritual communion.

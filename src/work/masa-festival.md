@@ -2,7 +2,7 @@
 title: MASA Festival
 category: International curation
 role: Curatorial committee member & MASA Lab advisor
-year: '2026'
+year: 2024 & 2026
 summary: Helping shape the program of the Marché des Arts du Spectacle d’Abidjan in Côte d’Ivoire, and advising its MASA Lab emerging artists.
 cover: /media/masa-festival.jpg
 coverAlt: A performer on horseback at MASA Festival in Abidjan

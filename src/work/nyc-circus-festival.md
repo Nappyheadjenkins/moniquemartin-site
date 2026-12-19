@@ -2,7 +2,7 @@
 title: New York City Circus Festival
 category: Contemporary circus
 role: Curator
-year: ''
+year: '2025'
 summary: 'Curating Bryant Park’s first-ever circus festival: seven companies of aerialists, acrobats and clowns, free on the lawn in Midtown.'
 cover: /media/nyc-circus-festival.jpg
 coverAlt: An aerialist performing on a hoop under blue light
