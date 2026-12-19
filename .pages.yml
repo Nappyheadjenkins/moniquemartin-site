@@ -119,6 +119,23 @@ content:
           - { name: name, label: Name, type: string }
           - { name: logo, label: Logo, type: image }
       - { name: body, label: Bio, type: rich-text }
+  - name: press
+    label: Press page
+    type: file
+    path: src/_data/press.json
+    format: json
+    fields:
+      - { name: headline, label: Page title, type: string }
+      - name: items
+        label: Articles (first = top)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Headline, type: string }
+          - { name: outlet, label: Publication, type: string }
+          - { name: author, label: Writer, type: string }
+          - { name: date, label: Date, type: string }
+          - { name: url, label: Link, type: string }
   - name: site
     label: Site settings
     type: file

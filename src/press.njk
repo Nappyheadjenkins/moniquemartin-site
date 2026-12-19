@@ -1,0 +1,19 @@
+---
+layout: base.njk
+permalink: /press/
+title: Press
+eleventyExcludeFromCollections: true
+---
+<section class="hero hero-short">
+  <h1 class="display reveal">{{ press.headline or "Press" }}</h1>
+</section>
+<ol class="work-list press-list">
+  {% for p in press.items %}
+  <li class="reveal"><a href="{{ p.url }}" target="_blank" rel="noopener">
+    <span class="num">{{ loop.index | pad }}</span>
+    <span class="t">{{ p.title }}</span>
+    <span class="r">{{ p.outlet }}{% if p.author %} · {{ p.author }}{% endif %}</span>
+    <span class="y"><span>{{ p.date }} <span aria-hidden="true">↗</span></span><span class="h-off-inline">Opens {{ p.url | linkHost }} in a new tab</span></span>
+  </a></li>
+  {% endfor %}
+</ol>

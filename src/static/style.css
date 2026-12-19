@@ -160,3 +160,9 @@ section,.hero-img,.next,.project>header{padding-left:var(--pad);padding-right:va
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media(max-width:480px){.top{padding-top:14px;padding-bottom:14px}.mark{font-size:1rem}.top nav{gap:14px;font-size:.95rem}}
+.press-list .t{font-size:clamp(1.4rem,3.2vw,2.8rem);line-height:1.05}
+.press-list .h-off-inline{font-size:.8rem;opacity:0;transition:opacity .25s}
+.press-list a:hover .h-off-inline,.press-list a:focus-visible .h-off-inline{opacity:1}
+@media(hover:none){.press-list .h-off-inline{display:none}}
+.press-list .y{display:flex;flex-direction:column;gap:2px}
+@media(min-width:900px){.press-list .y{white-space:nowrap;align-items:flex-end}.press-list a{grid-template-columns:3em 1.6fr 1fr 12em}}
