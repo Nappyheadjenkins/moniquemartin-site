@@ -136,6 +136,8 @@ content:
           - { name: author, label: Writer, type: string }
           - { name: date, label: Date, type: string }
           - { name: url, label: Link, type: string }
+          - { name: image, label: Thumbnail, type: image }
+          - { name: imageAlt, label: Thumbnail description, type: string }
   - name: site
     label: Site settings
     type: file
